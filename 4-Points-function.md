@@ -1,3 +1,4 @@
+# Import libraries
 import numpy as np
 import tensorflow as tf
 import matplotlib.pyplot as plt
@@ -58,3 +59,5 @@ plt.ylabel('y')
 plt.grid(True)
 plt.axis('equal')
 plt.show()````
+
+
